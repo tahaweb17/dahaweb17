@@ -1,0 +1,171 @@
+```html
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROTA PARFÜM</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #fff;
+            color: #222;
+        }
+
+        header {
+            padding: 25px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        header h1 {
+            font-size: 32px;
+            letter-spacing: 5px;
+        }
+
+        header p {
+            margin-top: 8px;
+            color: #777;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 70px 20px;
+            background: linear-gradient(135deg, #fff1f5, #fff8ed);
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 14px 28px;
+            background: #222;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+        }
+
+        .products {
+            padding: 50px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .products h2 {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .product-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .product {
+            border: 1px solid #eee;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            background: white;
+        }
+
+        .product-image {
+            height: 220px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #f7d9e5, #f5e3c5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 55px;
+            margin-bottom: 18px;
+        }
+
+        .product h3 {
+            margin-bottom: 10px;
+        }
+
+        .price {
+            font-size: 20px;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #222;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>ROTA</h1>
+    <p>Parfüm & Koku</p>
+</header>
+
+<section class="hero">
+    <h2>Kendine Özel Kokunu Keşfet</h2>
+    <p>Şık, etkileyici ve unutulmaz kokular.</p>
+    <a href="#urunler" class="button">Ürünleri Gör</a>
+</section>
+
+<section class="products" id="urunler">
+    <h2>Öne Çıkan Parfümler</h2>
+
+    <div class="product-list">
+
+        <div class="product">
+            <div class="product-image">🌸</div>
+            <h3>ROTA Rose</h3>
+            <p>Zarif ve çiçeksi koku</p>
+            <div class="price">599 TL</div>
+            <a href="#" class="button">Sipariş Ver</a>
+        </div>
+
+        <div class="product">
+            <div class="product-image">✨</div>
+            <h3>ROTA Gold</h3>
+            <p>Özel ve kalıcı koku</p>
+            <div class="price">699 TL</div>
+            <a href="#" class="button">Sipariş Ver</a>
+        </div>
+
+        <div class="product">
+            <div class="product-image">🌹</div>
+            <h3>ROTA Red</h3>
+            <p>Güçlü ve etkileyici koku</p>
+            <div class="price">649 TL</div>
+            <a href="#" class="button">Sipariş Ver</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 ROTA PARFÜM - Tüm hakları saklıdır.</p>
+</footer>
+
+</body>
+</html>
+```
